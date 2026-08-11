@@ -1,0 +1,6 @@
+[$i]
+
+[TimeZones]
+LocalZone=Europe/Sofia
+ZoneinfoDir=/etc/zoneinfo
+Zonetab=/etc/zoneinfo/zone.tab

@@ -1,0 +1,12 @@
+[$i]
+
+[DBUS]
+Address[$e]="unix:path=$XDG_RUNTIME_DIR/bus"
+
+[Data]
+Method=UnixPath
+UnixPath[$e]=$XDG_RUNTIME_DIR/akonadi/akonadiserver-cmd.socket
+
+[Notifications]
+Method=UnixPath
+UnixPath[$e]=$XDG_RUNTIME_DIR/akonadi/akonadiserver-ntf.socket

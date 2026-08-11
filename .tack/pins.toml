@@ -1,0 +1,100 @@
+[all_follow]
+fenix = ["fenix"]
+flake-compat = ["flake-compat"]
+flake-parts = ["flake-parts"]
+nixpkgs = ["nixpkgs", "nixpkgs-lib", "nixpkgs-unstable"]
+rust = ["rust", "rust-overlay"]
+
+[inputs]
+helix.url = "gh:helix-editor/helix"
+
+[inputs.cachyos-ananicy-rules]
+tag = "{version}"
+type = "fetch"
+url = "cachyos:ananicy-rules"
+
+[inputs.disko]
+group = "nix"
+url = "nix-community:disko"
+
+[inputs.flake-compat]
+group = "nix"
+url = "nixos:flake-compat"
+
+[inputs.flake-parts]
+group = "nix"
+url = "gh:hercules-ci/flake-parts"
+
+[inputs.fenix]
+group = "rust"
+url = "nix-community:fenix"
+
+[inputs.home-manager]
+group = "nix"
+url = "nix-community:home-manager"
+
+[inputs.nix-index]
+tag = "v{version}"
+type = "fetch"
+url = "nixos:nix-index"
+
+[inputs.nixos-hardware]
+group = "nix"
+url = "nixos:nixos-hardware"
+
+[inputs.nixpkgs]
+group = "nix"
+url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+
+[inputs.proton-cachyos-bin-x64]
+group = "proton"
+tag = "cachyos-{version}-slr"
+tags_from = "gh:CachyOS/proton-cachyos"
+type = "fixed"
+url = "cachyos-http:proton-cachyos/releases/download/cachyos-{version}-slr/proton-cachyos-{version}-slr-x86_64.tar.xz"
+
+[inputs.proton-cachyos-bin-x64-v3]
+group = "proton"
+tag = "cachyos-{version}-slr"
+tags_from = "gh:CachyOS/proton-cachyos"
+type = "fixed"
+url = "cachyos-http:proton-cachyos/releases/download/cachyos-{version}-slr/proton-cachyos-{version}-slr-x86_64_v3.tar.xz"
+
+[inputs.proton-ge-bin-x64]
+group = "proton"
+tag = "GE-Proton{version}"
+tags_from = "gh:GloriousEggroll/proton-ge-custom"
+type = "fixed"
+url = "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton{version}/GE-Proton{version}-x86_64.tar.gz"
+
+[inputs.rust-overlay]
+group = "rust"
+url = "gh:oxalica/rust-overlay"
+
+[inputs.tack]
+group = "nix"
+tag = "v{version}"
+type = "fetch"
+url = "gh:manic-systems/tack"
+
+[inputs.tuxedo-control-center]
+tag = "v{version}"
+type = "fetch"
+url = "gh:tuxedocomputers/tuxedo-control-center"
+
+[inputs.vkd3d-proton_3]
+submodules = true
+tag = "v3.{version}"
+type = "fetch"
+url = "gh-git:HansKristian-Work/vkd3d-proton"
+
+[shorturls]
+cachyos = "gh:CachyOS/{path}"
+cachyos-http = "https://github.com/CachyOS/{path}"
+gh = "github:{path}"
+gh-git = "git+https://github.com/{path}.git"
+nix-community = "gh:nix-community/{path}"
+nixos = "gh:NixOS/{path}"
+
+[tack]
+recomposable = true

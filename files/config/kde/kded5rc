@@ -1,0 +1,4 @@
+[$i]
+
+[Module-device_automounter]
+autoload=false

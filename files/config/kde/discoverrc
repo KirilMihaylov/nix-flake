@@ -1,0 +1,7 @@
+[$i]
+
+[FlatpakSources]
+Sources=flathub,flathub-beta
+
+[Software]
+UseOfflineUpdates=true

@@ -1,0 +1,5 @@
+[$i]
+
+[General]
+Path[$e]=$HOME/.local/share/local-mail
+TopLevelIsContainer=true

@@ -1,0 +1,5 @@
+[$i]
+
+[Agent]
+DesiredOnlineState=true
+Name=Local Folders

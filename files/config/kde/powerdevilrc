@@ -1,0 +1,10 @@
+[$i]
+
+[AC][Performance]
+PowerProfile=performance
+
+[Battery][Performance]
+PowerProfile=balanced
+
+[LowBattery][Performance]
+PowerProfile=power-saver

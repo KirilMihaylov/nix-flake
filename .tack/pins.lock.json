@@ -1,0 +1,200 @@
+{
+  "$declared": {
+    "cachyos-ananicy-rules": "github:CachyOS/ananicy-rules",
+    "disko": "github:nix-community/disko",
+    "fenix": "github:nix-community/fenix",
+    "flake-compat": "github:NixOS/flake-compat",
+    "flake-parts": "github:hercules-ci/flake-parts",
+    "helix": "github:helix-editor/helix",
+    "home-manager": "github:nix-community/home-manager",
+    "nix-index": "github:NixOS/nix-index",
+    "nixos-hardware": "github:NixOS/nixos-hardware",
+    "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
+    "proton-cachyos-bin-x64": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-{version}-slr/proton-cachyos-{version}-slr-x86_64.tar.xz",
+    "proton-cachyos-bin-x64-v3": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-{version}-slr/proton-cachyos-{version}-slr-x86_64_v3.tar.xz",
+    "proton-ge-bin-x64": "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton{version}/GE-Proton{version}-x86_64.tar.gz",
+    "rust-overlay": "github:oxalica/rust-overlay",
+    "tack": "github:manic-systems/tack",
+    "tuxedo-control-center": "github:tuxedocomputers/tuxedo-control-center",
+    "vkd3d-proton_3": "git+https://github.com/HansKristian-Work/vkd3d-proton.git"
+  },
+  "cachyos-ananicy-rules": {
+    "type": "github",
+    "owner": "CachyOS",
+    "repo": "ananicy-rules",
+    "rev": "fc705596091ce1eef82a68943951f0e649e0bb3e",
+    "narHash": "sha256-eaJV/REI/X8mrYuCrbCQuuseHMUpVQKJwrl1AGpQVnw=",
+    "lastModified": 1798252974,
+    "archive": {
+      "hash": "sha256-QqJWYt16yfOuksAxR+dtaiHtgWfNMlW7m7LdRxEUK4I=",
+      "outHash": "sha256-AizTwKipIcUzZvmCZWgsG1Ep66vHERKrnzXq7L1mMOg="
+    },
+    "public": true,
+    "tag": "1.1.51",
+    "version": "1.1.51"
+  },
+  "disko": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "disko",
+    "rev": "8eca3aab851775a085ffac33064f23d25af1ae5d",
+    "narHash": "sha256-QAeC6HlmUwsCD/99BMtaN+iAP7cKx+dgJThEjwyKbn0=",
+    "lastModified": 1798698284,
+    "public": true
+  },
+  "fenix": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "fenix",
+    "rev": "d5e5055f2e7109b55df0c4ef32187ecf7cd4830f",
+    "narHash": "sha256-Yyo2hrZHmHMK6QYpovN/RPk/NnmwRr+/rH1SkHpu1ME=",
+    "lastModified": 1798473549,
+    "public": true
+  },
+  "flake-compat": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "flake-compat",
+    "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+    "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
+    "lastModified": 1767039857,
+    "public": true
+  },
+  "flake-parts": {
+    "type": "github",
+    "owner": "hercules-ci",
+    "repo": "flake-parts",
+    "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+    "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+    "lastModified": 1796169493,
+    "public": true
+  },
+  "helix": {
+    "type": "github",
+    "owner": "helix-editor",
+    "repo": "helix",
+    "rev": "ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4",
+    "narHash": "sha256-jdHB5/uvwrlDis0ER0b6EfqElXqwJUSOj9g1fdxUqGQ=",
+    "lastModified": 1796020228,
+    "public": true
+  },
+  "home-manager": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "home-manager",
+    "rev": "74d075d0d6b249101f52b7c9c2ad9f3967442931",
+    "narHash": "sha256-EBfOTNraBMMW7TN1BMB571D4r5aC3E7eRLOfl+CaSck=",
+    "lastModified": 1798734104,
+    "public": true
+  },
+  "nix-index": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nix-index",
+    "rev": "51eb1326291787e6adb60853ea84838a2f5d7986",
+    "narHash": "sha256-BoizGB/K6t3HJFOzwPhb1R61eihg7ui+/D1Li8C+tOY=",
+    "lastModified": 1797457893,
+    "archive": {
+      "hash": "sha256-+dpk7Tr9Vcw/isVgAkVdlhzODF6ayLnHrJEe6rxAimg=",
+      "outHash": "sha256-XhZiBZ/Vwbh9CnQREIKKPovMIwq73Romx0otdpDorJ4="
+    },
+    "public": true,
+    "tag": "v0.1.13",
+    "version": "0.1.13"
+  },
+  "nixos-hardware": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixos-hardware",
+    "rev": "1f935ac7edd18a3a189d8e9cd81c19e7525dedd4",
+    "narHash": "sha256-EgkMJOy9iMccn+naL02u+m4xc7aJwD2IvshuqCcWU2E=",
+    "lastModified": 1798725720,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "tarball",
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1155246.0a961f2ba865/nixexprs.tar.zst?lastModified=1798585937&rev=0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+    "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+    "narHash": "sha256-LNNNUudYrY2Rjkjh9I+2lI4ZL5zYsYkN26Wcy152fX0=",
+    "lastModified": 1798585937
+  },
+  "proton-cachyos-bin-x64": {
+    "type": "fixed",
+    "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261204-slr/proton-cachyos-11.0-20261204-slr-x86_64.tar.xz",
+    "sha256": "sha256-FsfOWMUTeSEOgMbqkN9oi4a8rnv+OCSs99VYRGorXPk=",
+    "unpack": "tarball",
+    "tag": "cachyos-11.0-20261204-slr",
+    "version": "11.0-20261204"
+  },
+  "proton-cachyos-bin-x64-v3": {
+    "type": "fixed",
+    "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261204-slr/proton-cachyos-11.0-20261204-slr-x86_64_v3.tar.xz",
+    "sha256": "sha256-h11fT9gq/J8KEnAHMJL9hIVeMry3tIl59uTrLK+4cuk=",
+    "unpack": "tarball",
+    "tag": "cachyos-11.0-20261204-slr",
+    "version": "11.0-20261204"
+  },
+  "proton-ge-bin-x64": {
+    "type": "fixed",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-20/GE-Proton11-20-x86_64.tar.gz",
+    "sha256": "sha256-elISpe+DKdrr1yavpF22KB+OnX17H52hfbMCD4wiv/E=",
+    "unpack": "tarball",
+    "tag": "GE-Proton11-20",
+    "version": "11-20"
+  },
+  "rust": {
+    "type": "github",
+    "owner": "oxalica",
+    "repo": "rust-overlay",
+    "rev": "2218bb2a9ebb59adb5280d7be8e67ac792d26a01",
+    "narHash": "sha256-B/eSq/sL/JDRiuIJ9gm/SbcbWR+e637Rq1VoD1mBy84=",
+    "lastModified": 1795946696,
+    "public": true
+  },
+  "rust-overlay": {
+    "type": "github",
+    "owner": "oxalica",
+    "repo": "rust-overlay",
+    "rev": "a1f0647af3cee99ebb5588c72b326ec46437bd9f",
+    "narHash": "sha256-sT3h7y+LNJZb9RojEr6/eHUKUxtVo3RShpQ3IQosz60=",
+    "lastModified": 1798708126,
+    "public": true
+  },
+  "tack": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "tack",
+    "rev": "393ed432b3321a44a87e8a588552b51d5dad8f6e",
+    "narHash": "sha256-CUECELH3ty3Imlmbt88IC+ZkUxHPyd3FHuN9WWG4P+c=",
+    "lastModified": 1795730888,
+    "public": true,
+    "tag": "v2.0.0",
+    "version": "2.0.0"
+  },
+  "tuxedo-control-center": {
+    "type": "github",
+    "owner": "tuxedocomputers",
+    "repo": "tuxedo-control-center",
+    "rev": "a28e9aa6831db6a3366f4cc805f00a73519ea6c3",
+    "narHash": "sha256-hqI4FVcW0BWU4dJ74PITWPtbkjhHaq6CTPMuJv9lJ8M=",
+    "lastModified": 1797521655,
+    "archive": {
+      "hash": "sha256-kLE73xeSRzDQ+8ialcYPbcMWsuRSEJ9iGsrloR2QzFE=",
+      "outHash": "sha256-t0UwOSbnwbY1zBTCl6ejYAkTzGWcgyYqEOQcFEyCxPs="
+    },
+    "public": true,
+    "tag": "v3.2.0",
+    "version": "3.2.0"
+  },
+  "vkd3d-proton_3": {
+    "type": "git",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton.git",
+    "ref": "refs/tags/v3.2",
+    "rev": "16ff748bd71a8662ac993fdf66f79370357608c4",
+    "narHash": "sha256-A8SwR06M6fx1BlVE6J6BQIebrfNQYhFNSa1hJY6uZyY=",
+    "lastModified": 1796383209,
+    "submodules": true,
+    "tag": "v3.2",
+    "version": "3.2"
+  }
+}

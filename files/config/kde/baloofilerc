@@ -1,0 +1,7 @@
+[$i]
+
+[General]
+dbVersion=2
+exclude folders[$e]=$HOME/
+folders[$e]=$HOME/Documents/,$HOME/Music/,$HOME/Pictures/,$HOME/Videos/
+index hidden folders=true

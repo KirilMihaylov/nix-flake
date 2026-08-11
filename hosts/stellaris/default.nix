@@ -1,0 +1,47 @@
+{
+  self,
+  ...
+}:
+{
+  imports = with self.nixosModules; [
+    base
+    bluetooth
+    chromium-policies
+    containerisation
+    debug-info
+    desktop
+    development
+    discord
+    fend
+    flatpak
+    gaming
+    gpu-compute-nvidia
+    graphics-nvidia
+    gwenview
+    hardening
+    kernel-latest
+    kernel-ntsync
+    krita
+    ktorrent
+    librewolf
+    networking
+    office-suite
+    performance-optimisation
+    power-management
+    printing
+    razer-hardware
+    reverse-engineering
+    signal-desktop
+    spotify
+    ssh-agent-pam
+    telegram-desktop
+    thunderbird
+    thunderbolt-hardware
+    tuxedo-hardware
+    ungoogled-chromium
+    user-nox
+    virtualisation
+    vlc
+    wireguard
+  ];
+}

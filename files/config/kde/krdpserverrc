@@ -1,0 +1,5 @@
+[$i]
+
+[General]
+Certificate[$e]=$HOME/.local/share/krdpserver/krdp.crt
+CertificateKey[$e]=$HOME/.local/share/krdpserver/krdp.key

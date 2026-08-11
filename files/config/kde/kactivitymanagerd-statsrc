@@ -1,0 +1,7 @@
+[$i]
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-65a0a6fc-ac8e-4630-b400-bbcdab66b5b8]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.discover.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-global]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.discover.desktop

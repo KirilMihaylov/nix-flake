@@ -1,0 +1,5 @@
+[$i]
+
+[KSplash]
+Engine=KSplashQML
+Theme=org.kde.breeze.desktop
